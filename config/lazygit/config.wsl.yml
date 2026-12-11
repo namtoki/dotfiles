@@ -1,0 +1,5 @@
+os:
+  copyToClipboardCmd: >-
+    bash -o pipefail -c 'printf "%s" "$1" | iconv -f UTF-8 -t UTF-16LE | /mnt/c/Windows/System32/clip.exe' -- {{text}}
+  readFromClipboardCmd: >-
+    /mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe -NoProfile -NonInteractive -Command '[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new(); [Console]::Write((Get-Clipboard -Raw))'

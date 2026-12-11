@@ -50,6 +50,7 @@ info "Installing git config..."
 create_symlink "$DOTFILES_DIR/git/.gitconfig" "$HOME/.gitconfig"
 create_symlink "$DOTFILES_DIR/git/.gitconfig.github" "$HOME/.gitconfig.github"
 create_symlink "$DOTFILES_DIR/git/.gitconfig.gitlab-su" "$HOME/.gitconfig.gitlab-su"
+create_symlink "$DOTFILES_DIR/git/.gitconfig.bitbucket" "$HOME/.gitconfig.bitbucket"
 
 # ============================================
 # 2. XDG Config directory (~/.config)
@@ -88,6 +89,11 @@ create_symlink "$DOTFILES_DIR/config/starship.toml" "$HOME/.config/starship.toml
 
 # Yazi
 create_symlink "$DOTFILES_DIR/config/yazi" "$HOME/.config/yazi"
+
+# Lazygit: use the Windows clipboard in WSL
+if [[ -r /proc/sys/kernel/osrelease ]] && grep -qi microsoft /proc/sys/kernel/osrelease; then
+    create_symlink "$DOTFILES_DIR/config/lazygit/config.wsl.yml" "$HOME/.config/lazygit/config.yml"
+fi
 
 # ============================================
 # 3. Devbox Global configuration
