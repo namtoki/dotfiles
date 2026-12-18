@@ -98,7 +98,8 @@ cat ~/ghq/github.com/namtoki/dotfiles/config/alacritty/{alacritty,windows}.toml 
 ```
 
 The generated config combines the shared appearance with a Windows-only shell setting
-that starts a login zsh in the default WSL distribution instead of PowerShell.
+that starts a login zsh in the home directory of the default WSL distribution
+instead of PowerShell.
 Re-run the `cat` command whenever either source file changes.
 
 The config uses **FiraCode Nerd Font**, which must be installed on Windows (the bootstrap script installs it only inside WSL). Download it from [Nerd Fonts](https://www.nerdfonts.com/font-downloads) and install it on Windows.
