@@ -21,6 +21,16 @@ autoload -Uz compinit
 compinit
 
 # ============================================
+# History
+# ============================================
+HISTFILE="$HOME/.zsh_history"
+HISTSIZE=100000
+SAVEHIST=100000
+setopt SHARE_HISTORY          # セッション間で履歴を共有
+setopt HIST_IGNORE_DUPS
+setopt HIST_IGNORE_SPACE
+
+# ============================================
 # Key Bindings
 # ============================================
 bindkey '^P' up-line-or-history      # Ctrl-p で履歴を遡る
