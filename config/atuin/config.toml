@@ -1,0 +1,6 @@
+auto_sync = false
+update_check = false
+filter_mode = "workspace"
+bind_up_arrow = false
+bind_ai_resume = false
+enter_accept = false

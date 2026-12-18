@@ -38,6 +38,28 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/namtoki/dotfiles/main/bo
 
 ## Post-Setup Configuration
 
+### Terminal appearance
+
+Ghostty and Alacritty use Kanagawa Wave at 90% opacity. The prompt directory is blue,
+the active tmux pane has a gold border, and a failed command turns the prompt arrow red.
+The preview is a color reference, not a screenshot.
+
+![Kanagawa Wave prompt and tmux pane preview](docs/wave-preview.svg)
+
+For an optional system-aware Ghostty theme, replace `theme = Kanagawa Wave` with
+`theme = light:Kanagawa Lotus,dark:Kanagawa Wave`. This switches Ghostty, not tmux or Neovim.
+
+### Local history search
+
+Press `Ctrl+R` for Atuin history in the current Git workspace. Press `Ctrl+R` again
+inside search to cycle filters. Enter returns the command to the prompt for editing;
+it does not execute it. The arrow keys and `Ctrl+P` / `Ctrl+N` retain their zsh behavior.
+History stays local; no account or sync setup is needed.
+
+New commands are recorded automatically. To also search pre-existing zsh history,
+run `atuin import zsh` once, then use the global filter to find imported commands
+that have no working directory.
+
 ### Git User Settings
 
 After setup, edit the Git config files with your actual name and email:

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="152" viewBox="0 0 640 152" role="img" aria-labelledby="title">
+  <title id="title">Kanagawa Wave prompt and pane color reference</title>
+  <rect width="640" height="152" rx="8" fill="#1f1f28"/>
+  <g font-family="monospace" font-size="16" fill="#dcd7ba">
+    <text x="20" y="35" fill="#7e9cd8">dotfiles<tspan fill="#957fb8"> main</tspan></text>
+    <text x="20" y="62"><tspan fill="#98bb6c">❯</tspan> git status --short</text>
+    <text x="20" y="89"><tspan fill="#c34043"> M</tspan> README.md</text>
+    <path d="M340 10v100" stroke="#e6c384" stroke-width="3"/>
+    <text x="360" y="35" fill="#7e9cd8">~/projects</text>
+    <text x="360" y="62" fill="#98bb6c">❯</text>
+    <rect x="10" y="120" width="70" height="23" rx="3" fill="#98bb6c"/>
+    <text x="24" y="137" fill="#1f1f28">main</text>
+    <text x="90" y="137" fill="#7e9cd8">dotfiles</text>
+  </g>
+</svg>

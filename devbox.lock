@@ -1,6 +1,44 @@
 {
   "lockfile_version": "1",
   "packages": {
+    "atuin@latest": {
+      "last_modified": "2026-12-15T06:00:05Z",
+      "resolved": "github:NixOS/nixpkgs/082643466abda56ec087bdb1279e1e1777d9c5ca#atuin",
+      "source": "devbox-search",
+      "version": "18.28.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/d7jmp6m9l8f0lspa83cjic8l8hh5s3ds-atuin-18.28.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/d7jmp6m9l8f0lspa83cjic8l8hh5s3ds-atuin-18.28.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/565yyghz3cpjf48wvk7761kachpzmw0p-atuin-18.28.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/565yyghz3cpjf48wvk7761kachpzmw0p-atuin-18.28.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/9lcwsndsvbkrp0h0ckv0yyz6z673vqnm-atuin-18.28.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/9lcwsndsvbkrp0h0ckv0yyz6z673vqnm-atuin-18.28.0"
+        }
+      }
+    },
     "awscli2@latest": {
       "last_modified": "2026-05-21T08:15:18Z",
       "resolved": "github:NixOS/nixpkgs/4a29d733e8a7d5b824c3d8c958a946a9867b3eb2#awscli2",

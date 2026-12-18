@@ -23,7 +23,8 @@
     "nodejs@22",
     "uv@latest",
     "tfenv@latest",
-    "awscli2@latest"
+    "awscli2@latest",
+    "atuin@latest"
   ],
   "shell": {
     "init_hook": [

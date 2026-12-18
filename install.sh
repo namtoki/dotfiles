@@ -87,6 +87,9 @@ create_symlink "$DOTFILES_DIR/config/ghostty" "$HOME/.config/ghostty"
 # Starship
 create_symlink "$DOTFILES_DIR/config/starship.toml" "$HOME/.config/starship.toml"
 
+# Atuin
+create_symlink "$DOTFILES_DIR/config/atuin/config.toml" "${XDG_CONFIG_HOME:-$HOME/.config}/atuin/config.toml"
+
 # Yazi
 create_symlink "$DOTFILES_DIR/config/yazi" "$HOME/.config/yazi"
 

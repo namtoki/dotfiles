@@ -4,15 +4,15 @@ return {
     event = "VeryLazy",
     opts = function()
       local colors = {
-        bg = "#1a1b26",
-        fg = "#c0caf5",
-        yellow = "#e0af68",
-        cyan = "#7dcfff",
-        green = "#9ece6a",
-        orange = "#ff9e64",
-        magenta = "#bb9af7",
-        blue = "#7aa2f7",
-        red = "#f7768e",
+        bg = "#1f1f28",
+        fg = "#dcd7ba",
+        yellow = "#e6c384",
+        cyan = "#7aa89f",
+        green = "#98bb6c",
+        orange = "#ffa066",
+        magenta = "#957fb8",
+        blue = "#7e9cd8",
+        red = "#e46876",
       }
 
       local conditions = {

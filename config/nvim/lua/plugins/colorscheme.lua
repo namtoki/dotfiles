@@ -62,6 +62,8 @@ return {
   },
   {
     "OXY2DEV/markview.nvim",
+    -- Newer revisions contain invalid Lua (!) in utils.lua.
+    commit = "a6dbc5a4a4828b474c81fbcec11546cbd9000e3b",
     submodules = false,
     dependencies = { "nvim-treesitter/nvim-treesitter", "nvim-tree/nvim-web-devicons" },
     config = function()
