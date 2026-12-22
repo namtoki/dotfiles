@@ -159,6 +159,18 @@ Install FiraCode Nerd Font on Windows, as described above. Unblurred transparenc
 requires Windows 11; on Windows 10, set `"useAcrylic": true` for blurred transparency.
 Use Windows Terminal 1.22 or later for Sixel image support.
 
+The background uses the official Ubuntu 26.04 wallpaper at 20% image opacity,
+while the terminal background remains 90% opaque. Download it on Windows before
+applying the config (PowerShell):
+
+```powershell
+New-Item -ItemType Directory -Force "$env:USERPROFILE\Pictures\Terminal" | Out-Null
+Invoke-WebRequest -Uri "https://ubuntu.com/wp-content/uploads/834a/High-contrastResolute_Raccoon_Wallpaper_Color_1920x1080.png" -OutFile "$env:USERPROFILE\Pictures\Terminal\ubuntu-26.04.png"
+```
+
+Wallpaper source: [Canonical's Ubuntu 26.04 announcement](https://ubuntu.com/blog/unmasking-the-resolute-raccoon).
+Remove the three `backgroundImage*` settings to return to a plain background.
+
 ## Customization
 
 ### Adding Packages

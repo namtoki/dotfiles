@@ -6,6 +6,9 @@
   "profiles": {
     "defaults": {
       "colorScheme": "Kanagawa Wave",
+      "backgroundImage": "%USERPROFILE%\\Pictures\\Terminal\\ubuntu-26.04.png",
+      "backgroundImageOpacity": 0.2,
+      "backgroundImageStretchMode": "uniformToFill",
       "font": {
         "face": "FiraCode Nerd Font",
         "size": 12
