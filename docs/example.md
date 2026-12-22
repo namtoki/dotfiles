@@ -78,6 +78,21 @@ devbox global install
 
 <!-- end_slide -->
 
+画像を表示する
+==============
+
+![image:width:80%](wave-preview.png)
+
+画像のパスは、このMarkdownファイルからの相対パスです。
+
+```markdown
+![image:width:80%](wave-preview.png)
+```
+
+<!-- speaker_note: 画像は既存の配色プレビューをPNG化したものです。WindowsのWezTermとWSLで表示されない場合は --image-protocol iterm2 を指定します。 -->
+
+<!-- end_slide -->
+
 次は自分の発表に
 ================
 
@@ -86,6 +101,8 @@ devbox global install
 3. `<!-- end_slide -->` でスライドを追加する
 
 ### HTMLとして配布
+
+書き出す場合は、冒頭のテーマを `terminal-dark` から `dark` に変更します。
 
 ```bash
 presenterm --export-html docs/example.md

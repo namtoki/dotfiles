@@ -74,6 +74,8 @@ to quit. Saved edits reload automatically.
 WezTerm and Ghostty support image rendering; tmux passthrough is enabled for this.
 For Windows WezTerm with WSL, use `presenterm --image-protocol iterm2 slides.md`
 if automatic image detection fails.
+Windows Terminal 1.22+ supports Sixel images; use
+`presenterm --image-protocol sixel slides.md`.
 
 ### Git User Settings
 
@@ -137,6 +139,25 @@ cp ~/ghq/github.com/namtoki/dotfiles/config/wezterm/wezterm.lua "$WIN_HOME/.wezt
 Re-run the copy after editing the config. Install FiraCode Nerd Font on Windows,
 as described above. On macOS/Linux, `install.sh` links the config under
 `~/.config/wezterm` (or `$XDG_CONFIG_HOME/wezterm`); the default shell is unchanged.
+
+### Windows Terminal (WSL)
+
+`config/windows-terminal/settings.json` matches Alacritty's Kanagawa Wave palette,
+90% opacity, FiraCode Nerd Font at size 12, and `Ctrl+Space` tmux prefix.
+It starts maximized in focus mode (title bar and tabs hidden), with no padding or
+scrollbar, and launches a login zsh in the default WSL distribution's home directory.
+
+Open Windows Terminal settings with `Ctrl+,`, then select **Open JSON file**.
+Back up that file before replacing its contents with
+`config/windows-terminal/settings.json`; this replaces your existing customizations.
+Save and reopen Windows Terminal to apply the startup settings. Repeat after editing
+the repository config; `install.sh` does not install this Windows-side file.
+Use the command palette (`Ctrl+Shift+P`) and **Toggle focus mode** to restore the
+title bar and tabs when needed.
+
+Install FiraCode Nerd Font on Windows, as described above. Unblurred transparency
+requires Windows 11; on Windows 10, set `"useAcrylic": true` for blurred transparency.
+Use Windows Terminal 1.22 or later for Sixel image support.
 
 ## Customization
 

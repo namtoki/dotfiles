@@ -1,0 +1,68 @@
+{
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+  "defaultProfile": "{c6b7b532-f40d-4bdb-b46f-65f016ac9301}",
+  "launchMode": "maximizedFocus",
+  "alwaysShowTabs": false,
+  "profiles": {
+    "defaults": {
+      "colorScheme": "Kanagawa Wave",
+      "font": {
+        "face": "FiraCode Nerd Font",
+        "size": 12
+      },
+      "opacity": 90,
+      "useAcrylic": false,
+      "cursorShape": "filledBox",
+      "padding": "0",
+      "scrollbarState": "hidden"
+    },
+    "list": [
+      {
+        "guid": "{c6b7b532-f40d-4bdb-b46f-65f016ac9301}",
+        "name": "WSL (zsh)",
+        "commandline": "wsl.exe --cd ~ --exec zsh -l",
+        "hidden": false
+      }
+    ]
+  },
+  "schemes": [
+    {
+      "name": "Kanagawa Wave",
+      "background": "#1f1f28",
+      "foreground": "#dcd7ba",
+      "cursorColor": "#dcd7ba",
+      "selectionBackground": "#dcd7ba",
+      "black": "#090618",
+      "red": "#c34043",
+      "green": "#76946a",
+      "yellow": "#c0a36e",
+      "blue": "#7e9cd8",
+      "purple": "#957fb8",
+      "cyan": "#6a9589",
+      "white": "#c8c093",
+      "brightBlack": "#727169",
+      "brightRed": "#e82424",
+      "brightGreen": "#98bb6c",
+      "brightYellow": "#e6c384",
+      "brightBlue": "#7fb4ca",
+      "brightPurple": "#938aa9",
+      "brightCyan": "#7aa89f",
+      "brightWhite": "#dcd7ba"
+    }
+  ],
+  "actions": [
+    {
+      "command": {
+        "action": "sendInput",
+        "input": "\u0000"
+      },
+      "id": "User.TmuxPrefix"
+    }
+  ],
+  "keybindings": [
+    {
+      "id": "User.TmuxPrefix",
+      "keys": "ctrl+space"
+    }
+  ]
+}
