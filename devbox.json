@@ -24,7 +24,8 @@
     "uv@latest",
     "tfenv@latest",
     "awscli2@latest",
-    "atuin@latest"
+    "atuin@latest",
+    "presenterm@latest"
   ],
   "shell": {
     "init_hook": [

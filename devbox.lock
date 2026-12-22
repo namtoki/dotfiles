@@ -1020,6 +1020,54 @@
         }
       }
     },
+    "presenterm@latest": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#presenterm",
+      "source": "devbox-search",
+      "version": "0.16.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/ss0dvf9hmdz9d22l6vaqyy0wdb4xa336-presenterm-0.16.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/ss0dvf9hmdz9d22l6vaqyy0wdb4xa336-presenterm-0.16.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4mn4zxc3qb7k3anqbasd59s16kv40q7v-presenterm-0.16.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4mn4zxc3qb7k3anqbasd59s16kv40q7v-presenterm-0.16.1"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/kzkk6gywcwhghrdz0kyp7l7r4ijyangw-presenterm-0.16.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/kzkk6gywcwhghrdz0kyp7l7r4ijyangw-presenterm-0.16.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/jya3ygbzp8d11f73nn188lqhjb18abbl-presenterm-0.16.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/jya3ygbzp8d11f73nn188lqhjb18abbl-presenterm-0.16.1"
+        }
+      }
+    },
     "ripgrep@latest": {
       "last_modified": "2025-11-23T21:50:36Z",
       "resolved": "github:NixOS/nixpkgs/ee09932cedcef15aaf476f9343d1dea2cb77e261#ripgrep",

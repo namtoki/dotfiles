@@ -60,6 +60,21 @@ New commands are recorded automatically. To also search pre-existing zsh history
 run `atuin import zsh` once, then use the global filter to find imported commands
 that have no working directory.
 
+### Terminal presentations
+
+Presenterm is included in Devbox. Open a Markdown slide deck with:
+
+```bash
+presenterm slides.md
+```
+
+Separate slides with `<!-- end_slide -->`. Use the arrow keys to navigate and `q`
+to quit. Saved edits reload automatically.
+
+WezTerm and Ghostty support image rendering; tmux passthrough is enabled for this.
+For Windows WezTerm with WSL, use `presenterm --image-protocol iterm2 slides.md`
+if automatic image detection fails.
+
 ### Git User Settings
 
 After setup, edit the Git config files with your actual name and email:
@@ -103,6 +118,25 @@ instead of PowerShell.
 Re-run the `cat` command whenever either source file changes.
 
 The config uses **FiraCode Nerd Font**, which must be installed on Windows (the bootstrap script installs it only inside WSL). Download it from [Nerd Fonts](https://www.nerdfonts.com/font-downloads) and install it on Windows.
+
+### WezTerm on Windows (WSL)
+
+`config/wezterm/wezterm.lua` matches Alacritty's Kanagawa Wave palette, 90% opacity,
+FiraCode Nerd Font at size 12, borderless maximized window, and `Ctrl+Space` tmux prefix.
+The tab bar is hidden because tmux manages windows. On Windows it starts a login zsh
+in the default WSL distribution's home directory.
+
+Copy it to the Windows home directory (back up an existing `.wezterm.lua` first):
+
+```bash
+# Run inside WSL
+WIN_HOME="$(wslpath "$(cmd.exe /c 'echo %USERPROFILE%' 2>/dev/null | tr -d '\r')")"
+cp ~/ghq/github.com/namtoki/dotfiles/config/wezterm/wezterm.lua "$WIN_HOME/.wezterm.lua"
+```
+
+Re-run the copy after editing the config. Install FiraCode Nerd Font on Windows,
+as described above. On macOS/Linux, `install.sh` links the config under
+`~/.config/wezterm` (or `$XDG_CONFIG_HOME/wezterm`); the default shell is unchanged.
 
 ## Customization
 

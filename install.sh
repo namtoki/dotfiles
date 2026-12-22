@@ -81,6 +81,9 @@ fi
 # Alacritty
 create_symlink "$DOTFILES_DIR/config/alacritty" "$HOME/.config/alacritty"
 
+# WezTerm
+create_symlink "$DOTFILES_DIR/config/wezterm" "${XDG_CONFIG_HOME:-$HOME/.config}/wezterm"
+
 # Ghostty
 create_symlink "$DOTFILES_DIR/config/ghostty" "$HOME/.config/ghostty"
 
