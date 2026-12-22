@@ -1,6 +1,8 @@
 ---
 title: "My Terminal"
 sub_title: "dotfiles + presenterm"
+theme:
+  name: terminal-dark
 ---
 
 いつもの環境を、どのPCでも
