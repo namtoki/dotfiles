@@ -1,11 +1,14 @@
 # Font
 font-family = FiraCode Nerd Font
-font-size = 12
+font-size = 20
 
 # Window
 window-decoration = none
 theme = Kanagawa Wave
-background-opacity = 0.90
+background-opacity = 0.8
+background-image = ~/Documents/lofi2.jpeg
+background-image-fit = cover
+background-image-opacity = 0.3
 
 # Keybindings
 keybind = ctrl+space=text:\x00
